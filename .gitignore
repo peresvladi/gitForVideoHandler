@@ -21,7 +21,7 @@ modules/createValueTextarea.js
 modules/currentStart_or_defaultStart.js
 modules/deletingByKey.js
 modules/delLetters.js
-modules/descriptionOfTheContent.txt
+# modules/descriptionOfTheContent.txt
 modules/endStarAdd.js
 modules/getItemFunction.js
 modules/gettingAnItemDOMid.js
